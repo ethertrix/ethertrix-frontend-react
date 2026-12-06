@@ -64,8 +64,8 @@ export const fallbackCompanyProfile: CompanyProfile = {
     focus: 'Bridging Real-World Operational Problems With Software',
     bio: 'Ethertrix was founded on a singular conviction: operational friction should never constrain organizational growth. Having witnessed tournament directors handling physical brackets in pouring rain, fleet dispatchers reconciling spreadsheets past midnight, and advocates juggling disconnected legal files, our engineering leadership built Ethertrix to replace fragmented point-tools with unified, high-integrity digital systems.',
   },
-  contactEmail: 'contact@ethertrix.com',
-  contactPhone: '+91 98400 00000',
+  contactEmail: 'info@ethertrix.com',
+  contactPhone: '+91 9600718345',
   socialLinks: [
     { platform: 'LinkedIn', url: 'https://linkedin.com/company/ethertrix' },
     { platform: 'Instagram', url: 'https://instagram.com/ethertrix' },

@@ -28,7 +28,7 @@ export async function POST(req: NextRequest) {
     return NextResponse.json(
       {
         success: false,
-        error: 'Failed to deliver inquiry to backend service. Please email contact@ethertrix.com directly.',
+        error: 'Failed to deliver inquiry to backend service. Please email info@ethertrix.com directly.',
       },
       { status: 500 }
     );

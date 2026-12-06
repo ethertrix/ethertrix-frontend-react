@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { Mail, MapPin, Send, CheckCircle2, AlertCircle, Phone } from 'lucide-react';
+import { Mail, MapPin, Send, CheckCircle2, AlertCircle, Phone, MessageSquare } from 'lucide-react';
 import { submitInquiry } from '@/lib/api';
 
 const projectTypes = [
@@ -25,6 +25,7 @@ export default function ContactSection() {
 
   const [status, setStatus] = useState<'idle' | 'submitting' | 'success' | 'error'>('idle');
   const [statusMessage, setStatusMessage] = useState<string>('');
+  const [whatsappUrl, setWhatsappUrl] = useState<string>('');
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -37,6 +38,7 @@ export default function ContactSection() {
     setStatus('submitting');
     setStatusMessage('');
 
+    const submittedSnapshot = { ...formData };
     const res = await submitInquiry({
       name: formData.name,
       email: formData.email,
@@ -47,6 +49,16 @@ export default function ContactSection() {
     });
 
     if (res.success) {
+      const waText = encodeURIComponent(
+        `Hi Ethertrix, I just submitted an inquiry:\n` +
+        `Name: ${submittedSnapshot.name}\n` +
+        `Email: ${submittedSnapshot.email}\n` +
+        `Interest: ${submittedSnapshot.projectType}\n` +
+        (submittedSnapshot.company ? `Organization: ${submittedSnapshot.company}\n` : '') +
+        (submittedSnapshot.phone ? `Phone: ${submittedSnapshot.phone}\n` : '') +
+        `Message: ${submittedSnapshot.message}`
+      );
+      setWhatsappUrl(`https://wa.me/919600718345?text=${waText}`);
       setStatus('success');
       setStatusMessage(res.message || 'Thank you! Your message has been received. Our team will follow up within 24 hours.');
       setFormData({
@@ -59,7 +71,7 @@ export default function ContactSection() {
       });
     } else {
       setStatus('error');
-      setStatusMessage(res.message || 'Failed to submit. Please try again or email us directly.');
+      setStatusMessage(res.message || 'Failed to submit. Please try again or email info@ethertrix.com directly.');
     }
   };
 
@@ -86,8 +98,8 @@ export default function ContactSection() {
                 <Mail className="h-5 w-5 text-emerald-400 shrink-0 mt-0.5" />
                 <div>
                   <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider block">Direct Email</span>
-                  <a href="mailto:contact@ethertrix.com" className="text-sm font-medium text-white hover:text-emerald-400 transition-colors">
-                    contact@ethertrix.com
+                  <a href="mailto:info@ethertrix.com" className="text-sm font-medium text-white hover:text-emerald-400 transition-colors">
+                    info@ethertrix.com
                   </a>
                 </div>
               </div>
@@ -95,10 +107,21 @@ export default function ContactSection() {
               <div className="flex items-start gap-3.5 rounded-xl border border-white/5 bg-[#091222] p-4">
                 <Phone className="h-5 w-5 text-emerald-400 shrink-0 mt-0.5" />
                 <div>
-                  <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider block">Direct Line</span>
-                  <span className="text-sm font-medium text-white">
-                    +91 98400 00000
-                  </span>
+                  <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider block">Direct Line &amp; WhatsApp</span>
+                  <div className="flex flex-wrap items-center gap-3 mt-0.5">
+                    <a href="tel:+919600718345" className="text-sm font-medium text-white hover:text-emerald-400 transition-colors">
+                      +91 9600718345
+                    </a>
+                    <a
+                      href="https://wa.me/919600718345"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 rounded-full bg-emerald-500/10 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-400 border border-emerald-500/20 hover:bg-emerald-500/20 transition-colors"
+                    >
+                      <MessageSquare className="h-3 w-3" />
+                      <span>WhatsApp</span>
+                    </a>
+                  </div>
                 </div>
               </div>
 
@@ -196,7 +219,7 @@ export default function ContactSection() {
                     </label>
                     <input
                       type="tel"
-                      placeholder="e.g. +91 98400 00000"
+                      placeholder="e.g. +91 9600718345"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                       className="w-full rounded-xl border border-white/10 bg-[#060b13] px-4 py-3 text-sm text-white placeholder-slate-600 focus:border-emerald-500 focus:outline-none focus:ring-1 focus:ring-emerald-500"
@@ -221,9 +244,22 @@ export default function ContactSection() {
 
                 {/* Status alerts */}
                 {status === 'success' && (
-                  <div className="flex items-center gap-2 rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-3 text-xs text-emerald-400">
-                    <CheckCircle2 className="h-4 w-4 shrink-0" />
-                    <span>{statusMessage}</span>
+                  <div className="space-y-3 rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-4 text-xs text-emerald-400">
+                    <div className="flex items-center gap-2">
+                      <CheckCircle2 className="h-4 w-4 shrink-0" />
+                      <span>{statusMessage}</span>
+                    </div>
+                    {whatsappUrl && (
+                      <a
+                        href={whatsappUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-500 px-3.5 py-2 text-xs font-bold text-slate-950 hover:bg-emerald-400 transition-colors"
+                      >
+                        <MessageSquare className="h-3.5 w-3.5" />
+                        <span>Ping us on WhatsApp (+91 9600718345)</span>
+                      </a>
+                    )}
                   </div>
                 )}
 

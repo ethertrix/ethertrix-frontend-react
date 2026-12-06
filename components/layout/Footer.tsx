@@ -24,8 +24,8 @@ export default function Footer() {
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="h-4 w-4 text-emerald-400 shrink-0" />
-                <a href="mailto:contact@ethertrix.com" className="hover:text-emerald-400 transition-colors">
-                  contact@ethertrix.com
+                <a href="mailto:info@ethertrix.com" className="hover:text-emerald-400 transition-colors">
+                  info@ethertrix.com
                 </a>
               </div>
             </div>
