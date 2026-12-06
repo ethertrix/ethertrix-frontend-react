@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { ArrowRight, Layers, Smartphone, Database, Check } from 'lucide-react';
+import { ArrowRight, Check } from 'lucide-react';
 import { fallbackClientProjects } from '@/lib/fallback-data';
 
 const categories = ['All', 'Sports Technology', 'SaaS', 'Operations & Fleet', 'Legal Tech'];
@@ -20,18 +20,18 @@ export default function PortfolioSection() {
   });
 
   return (
-    <section id="portfolio" className="relative py-20 lg:py-28 border-t border-white/[0.06] bg-[#060b13]">
+    <section id="portfolio" className="relative py-20 lg:py-28 border-t border-white/[0.08] bg-[#05080f]">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         
         {/* Section Header */}
         <div className="mx-auto max-w-3xl text-center space-y-4">
-          <span className="text-xs font-bold uppercase tracking-widest text-emerald-400">
-            ENGINEERING TRACK RECORD
+          <span className="text-xs font-bold uppercase tracking-widest text-[#29b6f6]">
+            Engineering Track Record
           </span>
-          <h2 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl">
+          <h2 className="font-display text-3xl font-black tracking-tight text-white sm:text-4xl lg:text-5xl uppercase">
             Portfolio &amp; Solutions
           </h2>
-          <p className="text-base sm:text-lg leading-relaxed text-slate-400">
+          <p className="text-base sm:text-lg leading-relaxed text-slate-300">
             Real systems engineered for high-concurrency operations, mission-critical workflows, and enterprise compliance.
           </p>
         </div>
@@ -43,10 +43,10 @@ export default function PortfolioSection() {
               key={cat}
               type="button"
               onClick={() => setActiveCategory(cat)}
-              className={`rounded-full px-4 py-2 text-xs font-semibold transition-all ${
+              className={`rounded-full px-5 py-2 text-xs font-bold uppercase tracking-wider transition-all ${
                 activeCategory === cat
-                  ? 'bg-emerald-500 text-slate-950 shadow-md shadow-emerald-500/20'
-                  : 'border border-white/10 bg-white/[0.03] text-slate-400 hover:border-white/20 hover:text-white'
+                  ? 'bg-[#ff6d1a] text-slate-950 shadow-md shadow-[#ff6d1a]/25'
+                  : 'border border-white/10 bg-white/[0.03] text-slate-300 hover:border-[#29b6f6]/40 hover:text-white'
               }`}
             >
               {cat}
@@ -59,12 +59,17 @@ export default function PortfolioSection() {
           {filteredProjects.map((project) => (
             <div
               key={project.slug}
-              className="group rounded-3xl border border-white/5 bg-[#091222] p-8 flex flex-col justify-between transition-all duration-300 hover:border-emerald-500/30 hover:bg-[#0c1628]"
+              className="arena-card group rounded-3xl p-8 flex flex-col justify-between"
             >
               <div>
-                {/* Meta Header */}
                 <div className="flex items-center justify-between gap-3 mb-4">
-                  <span className="rounded-full bg-emerald-500/10 px-3 py-1 text-[11px] font-semibold text-emerald-400 border border-emerald-500/20">
+                  <span
+                    className={`rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-wider border ${
+                      project.type === 'Internal Product'
+                        ? 'bg-[#ff6d1a]/15 text-[#ff6d1a] border-[#ff6d1a]/30'
+                        : 'bg-[#29b6f6]/15 text-[#29b6f6] border-[#29b6f6]/30'
+                    }`}
+                  >
                     {project.type}
                   </span>
                   <span className="text-xs text-slate-400 font-mono">
@@ -72,7 +77,7 @@ export default function PortfolioSection() {
                   </span>
                 </div>
 
-                <h3 className="text-2xl font-bold text-white group-hover:text-emerald-400 transition-colors">
+                <h3 className="font-display text-2xl font-bold text-white group-hover:text-[#29b6f6] transition-colors">
                   {project.title}
                 </h3>
 
@@ -80,21 +85,19 @@ export default function PortfolioSection() {
                   {project.description}
                 </p>
 
-                {/* Challenge & Solution snippets */}
-                <div className="mt-6 space-y-3 rounded-xl border border-white/5 bg-white/[0.02] p-4 text-xs">
+                <div className="mt-6 space-y-3 rounded-xl border border-white/5 bg-[#05080f]/80 p-4 text-xs">
                   <div>
-                    <span className="font-semibold text-slate-400 uppercase tracking-wider block text-[10px]">Challenge</span>
+                    <span className="font-bold text-slate-400 uppercase tracking-wider block text-[10px]">Challenge</span>
                     <span className="text-slate-300">{project.challenge}</span>
                   </div>
                   <div>
-                    <span className="font-semibold text-emerald-400 uppercase tracking-wider block text-[10px]">Solution</span>
+                    <span className="font-bold text-[#29b6f6] uppercase tracking-wider block text-[10px]">Solution</span>
                     <span className="text-slate-300">{project.solution}</span>
                   </div>
                 </div>
 
-                {/* Capabilities list */}
                 <div className="mt-6">
-                  <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 block mb-2">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 block mb-2">
                     Key Capabilities:
                   </span>
                   <div className="flex flex-wrap gap-1.5">
@@ -103,7 +106,7 @@ export default function PortfolioSection() {
                         key={cap}
                         className="inline-flex items-center gap-1 rounded-md bg-white/[0.04] px-2.5 py-1 text-[11px] font-medium text-slate-300 border border-white/5"
                       >
-                        <Check className="h-3 w-3 text-emerald-400" />
+                        <Check className="h-3 w-3 text-[#ff6d1a]" />
                         <span>{cap}</span>
                       </span>
                     ))}
@@ -111,8 +114,7 @@ export default function PortfolioSection() {
                 </div>
               </div>
 
-              {/* Footer Tech Stack & Link */}
-              <div className="mt-8 pt-6 border-t border-white/5 flex flex-wrap items-center justify-between gap-4">
+              <div className="mt-8 pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
                 <div className="flex flex-wrap gap-1.5">
                   {project.techStack.map((tech) => (
                     <span
@@ -126,7 +128,7 @@ export default function PortfolioSection() {
 
                 <Link
                   href={project.slug === 'sports-os' ? '/products/sports-os' : `/portfolio/${project.slug}`}
-                  className="group/link inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-400 hover:text-emerald-300 transition-colors"
+                  className="group/link inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#ff6d1a] hover:text-[#ff8138] transition-colors"
                 >
                   <span>Explore System</span>
                   <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover/link:translate-x-1" />

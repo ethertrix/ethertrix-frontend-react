@@ -1,22 +1,23 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { ArrowRight, Code, HeartHandshake, Lightbulb } from 'lucide-react';
 
 export default function FounderStorySection() {
   return (
-    <section className="relative py-20 lg:py-28 border-t border-white/[0.06] bg-[#060b13]">
+    <section className="relative py-20 lg:py-28 border-t border-white/[0.08] bg-[#05080f]">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
-        <div className="rounded-3xl border border-white/10 bg-gradient-to-br from-[#0c1626] via-[#09111e] to-[#060b13] p-8 sm:p-12 lg:p-16 relative overflow-hidden">
+        <div className="rounded-3xl border border-white/10 bg-gradient-to-br from-[#0e172c] via-[#09101f] to-[#05080f] p-8 sm:p-12 lg:p-16 relative overflow-hidden">
           
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             
             {/* Left Narrative */}
             <div className="lg:col-span-8 space-y-6 text-left">
-              <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/20 bg-emerald-500/10 px-3.5 py-1 text-xs font-semibold text-emerald-400">
+              <div className="inline-flex items-center gap-2 rounded-full border border-[#ff6d1a]/30 bg-[#ff6d1a]/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#ff6d1a]">
                 <Lightbulb className="h-3.5 w-3.5" />
-                <span>FOUNDER &amp; COMPANY PERSPECTIVE</span>
+                <span>Founder &amp; Company Perspective</span>
               </div>
 
-              <h2 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+              <h2 className="font-display text-3xl font-black tracking-tight text-white sm:text-4xl uppercase">
                 Engineering + Software + Entrepreneurship
               </h2>
 
@@ -31,7 +32,7 @@ export default function FounderStorySection() {
               <div className="pt-2">
                 <Link
                   href="/about"
-                  className="group inline-flex items-center gap-2 rounded-full bg-emerald-500 px-6 py-3 text-xs font-bold uppercase tracking-wider text-slate-950 hover:bg-emerald-400 transition-all"
+                  className="group inline-flex items-center gap-2 rounded-full bg-[#ff6d1a] px-6 py-3 text-xs font-bold uppercase tracking-wider text-slate-950 hover:bg-[#ff8138] transition-all"
                 >
                   <span>Meet Ethertrix</span>
                   <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
@@ -41,33 +42,37 @@ export default function FounderStorySection() {
 
             {/* Right Visual Card */}
             <div className="lg:col-span-4">
-              <div className="rounded-2xl border border-white/10 bg-[#070e1c] p-6 space-y-4">
+              <div className="rounded-2xl border border-[#29b6f6]/25 bg-[#060b16] p-6 space-y-4">
                 <div className="flex items-center gap-3 border-b border-white/10 pb-4">
-                  <div className="h-10 w-10 rounded-full bg-emerald-500/20 flex items-center justify-center text-emerald-400 font-bold">
-                    E
-                  </div>
+                  <Image
+                    src="/ethertrix-brand-logo.png"
+                    alt="ETHERTRIX"
+                    width={40}
+                    height={20}
+                    className="h-6 w-auto object-contain"
+                  />
                   <div>
                     <h3 className="text-sm font-bold text-white">Ethertrix Engineering</h3>
-                    <span className="text-[11px] text-slate-400">Chennai &bull; Global Ecosystem</span>
+                    <span className="text-[11px] text-[#29b6f6]">Chennai &bull; Global Ecosystem</span>
                   </div>
                 </div>
 
                 <div className="space-y-3 text-xs text-slate-400">
-                  <div className="flex items-center gap-2 text-slate-300">
-                    <Code className="h-4 w-4 text-emerald-400 shrink-0" />
+                  <div className="flex items-center gap-2 text-slate-200">
+                    <Code className="h-4 w-4 text-[#29b6f6] shrink-0" />
                     <span>Engineered from First Principles</span>
                   </div>
-                  <div className="flex items-center gap-2 text-slate-300">
-                    <HeartHandshake className="h-4 w-4 text-emerald-400 shrink-0" />
+                  <div className="flex items-center gap-2 text-slate-200">
+                    <HeartHandshake className="h-4 w-4 text-[#ff6d1a] shrink-0" />
                     <span>Real-world Operational Empathy</span>
                   </div>
-                  <div className="flex items-center gap-2 text-slate-300">
-                    <Lightbulb className="h-4 w-4 text-emerald-400 shrink-0" />
+                  <div className="flex items-center gap-2 text-slate-200">
+                    <Lightbulb className="h-4 w-4 text-[#29b6f6] shrink-0" />
                     <span>Purposeful Digital Workflows</span>
                   </div>
                 </div>
 
-                <div className="pt-3 border-t border-white/5 text-[11px] text-emerald-400 font-mono">
+                <div className="pt-3 border-t border-white/5 text-[11px] text-[#ff6d1a] font-mono">
                   &ldquo;A technology company building products and powering the next generation of sports operations.&rdquo;
                 </div>
               </div>

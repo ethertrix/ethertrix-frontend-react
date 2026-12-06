@@ -64,18 +64,18 @@ const techServices = [
 
 export default function TechServicesSection() {
   return (
-    <section id="tech-services" className="relative py-20 lg:py-28 border-t border-white/[0.06] bg-[#060b13]">
+    <section id="tech-services" className="relative py-20 lg:py-28 border-t border-white/[0.08] bg-[#05080f]">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         
         {/* Section Header */}
         <div className="mx-auto max-w-3xl text-center space-y-4">
-          <span className="text-xs font-bold uppercase tracking-widest text-cyan-400">
-            ENGINEERING CAPABILITIES
+          <span className="text-xs font-bold uppercase tracking-widest text-[#29b6f6]">
+            Engineering Capabilities
           </span>
-          <h2 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl">
+          <h2 className="font-display text-3xl font-black tracking-tight text-white sm:text-4xl lg:text-5xl uppercase">
             From ideas to production-ready technology.
           </h2>
-          <p className="text-base sm:text-lg leading-relaxed text-slate-400">
+          <p className="text-base sm:text-lg leading-relaxed text-slate-300">
             Ethertrix works with organizations to transform complex requirements into reliable, scalable digital products. We accompany our partners from initial idea &rarr; product &rarr; deployment &rarr; ongoing technology support.
           </p>
         </div>
@@ -87,17 +87,17 @@ export default function TechServicesSection() {
             return (
               <div
                 key={service.title}
-                className="group rounded-2xl border border-white/5 bg-[#09111e] p-6 transition-all duration-300 hover:border-cyan-500/30 hover:bg-[#0b1626] hover:-translate-y-1"
+                className="arena-card group rounded-2xl p-6 hover:-translate-y-1"
               >
                 <div className="flex items-center justify-between mb-4">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-white/5 border border-white/10 text-cyan-400 group-hover:border-cyan-500/30 group-hover:bg-cyan-500/10 transition-colors">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#29b6f6]/10 border border-[#29b6f6]/25 text-[#29b6f6] group-hover:bg-[#29b6f6]/20 transition-colors">
                     <Icon className="h-5 w-5" />
                   </div>
-                  <span className="rounded bg-white/5 px-2 py-0.5 text-[10px] font-semibold text-slate-400">
+                  <span className="rounded bg-white/5 px-2 py-0.5 text-[10px] font-semibold text-slate-300">
                     {service.tag}
                   </span>
                 </div>
-                <h3 className="text-base font-bold text-white group-hover:text-cyan-400 transition-colors">
+                <h3 className="text-base font-bold text-white group-hover:text-[#29b6f6] transition-colors">
                   {service.title}
                 </h3>
                 <p className="mt-2 text-xs leading-relaxed text-slate-400">
@@ -112,7 +112,7 @@ export default function TechServicesSection() {
         <div className="mt-14 text-center">
           <Link
             href="/contact?service=tech"
-            className="group inline-flex items-center gap-2.5 rounded-full bg-cyan-500 px-8 py-3.5 text-sm font-semibold text-slate-950 shadow-lg shadow-cyan-500/20 hover:bg-cyan-400 hover:shadow-cyan-500/30 transition-all"
+            className="group inline-flex items-center gap-2.5 rounded-full bg-[#29b6f6] px-8 py-3.5 text-sm font-bold uppercase tracking-wider text-slate-950 shadow-lg shadow-[#29b6f6]/25 hover:bg-sky-300 transition-all"
           >
             <span>Build With Ethertrix</span>
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

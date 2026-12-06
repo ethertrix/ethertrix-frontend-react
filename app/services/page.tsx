@@ -206,21 +206,36 @@ export default function ServicesPage() {
         </div>
 
         {/* Call to Action Banner */}
-        <div className="rounded-3xl border border-cyan-500/30 bg-gradient-to-r from-[#0c182a] to-[#07101e] p-8 lg:p-12 text-center max-w-4xl mx-auto space-y-6">
-          <h2 className="text-2xl sm:text-3xl font-bold text-white">
+        <div className="rounded-3xl border border-[#29b6f6]/30 bg-gradient-to-r from-[#0d1629] to-[#070c17] p-8 lg:p-12 text-center max-w-4xl mx-auto space-y-6">
+          <h2 className="font-display text-2xl sm:text-3xl font-black text-white uppercase">
             Have a Technology or Sports Operations Project?
           </h2>
           <p className="text-slate-300 text-sm sm:text-base max-w-xl mx-auto">
-            Discuss your technical requirements with our engineering team. We deliver production-grade software with absolute certainty.
+            Discuss your technical requirements with our engineering team. Email{' '}
+            <a href="mailto:info@ethertrix.com" className="text-[#29b6f6] font-semibold hover:underline">
+              info@ethertrix.com
+            </a>{' '}
+            or message us on WhatsApp at{' '}
+            <a href="https://wa.me/919600718345" target="_blank" rel="noopener noreferrer" className="text-[#ff6d1a] font-semibold hover:underline">
+              +91 9600718345
+            </a>.
           </p>
-          <div>
+          <div className="flex flex-wrap items-center justify-center gap-4">
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 rounded-full bg-cyan-500 px-8 py-3.5 text-xs font-bold uppercase tracking-wider text-slate-950 hover:bg-cyan-400 transition-all shadow-lg shadow-cyan-500/20"
+              className="inline-flex items-center gap-2 rounded-full bg-[#ff6d1a] px-8 py-3.5 text-xs font-bold uppercase tracking-wider text-slate-950 hover:bg-[#ff8138] transition-all shadow-lg shadow-[#ff6d1a]/25"
             >
               <span>Build With Ethertrix</span>
               <ArrowRight className="h-4 w-4" />
             </Link>
+            <a
+              href="https://wa.me/919600718345"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-full border border-[#29b6f6]/40 bg-[#29b6f6]/10 px-8 py-3.5 text-xs font-bold uppercase tracking-wider text-white hover:bg-[#29b6f6]/20 transition-all"
+            >
+              <span>WhatsApp +91 9600718345</span>
+            </a>
           </div>
         </div>
 

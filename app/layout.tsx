@@ -1,7 +1,26 @@
 import type { Metadata } from 'next';
+import { Outfit, Plus_Jakarta_Sans, JetBrains_Mono } from 'next/font/google';
 import './globals.css';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
+
+const outfit = Outfit({
+  subsets: ['latin'],
+  variable: '--font-display',
+  display: 'swap',
+});
+
+const plusJakarta = Plus_Jakarta_Sans({
+  subsets: ['latin'],
+  variable: '--font-sans',
+  display: 'swap',
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ['latin'],
+  variable: '--font-mono',
+  display: 'swap',
+});
 
 export const metadata: Metadata = {
   title: 'ETHERTRIX | Technology That Powers Sports Operations',
@@ -40,8 +59,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
-      <body className="min-h-screen flex flex-col bg-[#060b13] text-slate-100 antialiased selection:bg-emerald-500/20 selection:text-emerald-300">
+    <html
+      lang="en"
+      className={`dark ${outfit.variable} ${plusJakarta.variable} ${jetbrainsMono.variable}`}
+    >
+      <body className="min-h-screen flex flex-col bg-[#05080f] text-slate-100 antialiased selection:bg-[#ff6d1a]/30 selection:text-white">
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
