@@ -131,7 +131,8 @@ export default function SportsOSShowcase() {
             <span>Flagship Product</span>
           </div>
           <h2 className="font-display text-3xl font-black tracking-tight text-white sm:text-4xl lg:text-5xl uppercase">
-            Introducing Ethertrix Sports OS
+            Introducing{' '}
+            <span className="text-brand-gradient">Ethertrix Sports OS</span>
           </h2>
           <p className="text-xl font-bold text-[#29b6f6]">
             One operating system for modern sports organizations.

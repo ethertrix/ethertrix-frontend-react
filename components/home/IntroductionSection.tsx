@@ -45,7 +45,8 @@ export default function IntroductionSection() {
             <span>Operational Unification</span>
           </div>
           <h2 className="font-display text-3xl font-black tracking-tight text-white sm:text-4xl lg:text-5xl uppercase">
-            We build technology that connects operations.
+            We build technology that{' '}
+            <span className="text-brand-gradient">connects operations.</span>
           </h2>
           <p className="text-base sm:text-lg leading-relaxed text-slate-300">
             Modern organizations often use multiple disconnected tools to manage their daily operations—spreadsheets for schedules, paper forms for registration, fragmented chats for coordination, and siloed payment links. Ethertrix brings these disconnected workflows together into unified, cohesive digital platforms.

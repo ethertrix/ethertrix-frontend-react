@@ -73,7 +73,8 @@ export default function SportsTechServicesSection() {
             Domain Expertise
           </span>
           <h2 className="font-display text-3xl font-black tracking-tight text-white sm:text-4xl lg:text-5xl uppercase">
-            Technology for the sports ecosystem.
+            Technology for the{' '}
+            <span className="text-brand-gradient">sports ecosystem.</span>
           </h2>
           <p className="text-base sm:text-lg leading-relaxed text-slate-300">
             Ethertrix combines deep software engineering expertise with an understanding of sports operational realities. We help sports organizations replace paper-heavy chaos with connected digital workflows.

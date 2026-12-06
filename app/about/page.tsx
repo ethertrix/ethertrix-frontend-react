@@ -27,7 +27,8 @@ export default function AboutPage() {
           </div>
 
           <h1 className="font-display text-4xl font-black tracking-tight sm:text-6xl uppercase">
-            Technology That Powers Sports Operations.
+            Technology That Powers{' '}
+            <span className="text-brand-gradient">Sports Operations.</span>
           </h1>
 
           <p className="text-xl font-bold text-[#ff6d1a]">

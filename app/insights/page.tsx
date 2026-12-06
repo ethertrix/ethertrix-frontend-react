@@ -62,7 +62,8 @@ export default function InsightsPage() {
             <span>Thought Leadership &bull; Architecture</span>
           </div>
           <h1 className="font-display text-4xl font-black tracking-tight sm:text-6xl uppercase">
-            Insights &amp; Engineering Perspectives.
+            Insights &amp;{' '}
+            <span className="text-brand-gradient">Engineering Perspectives.</span>
           </h1>
           <p className="text-lg text-slate-300 leading-relaxed">
             Deep dives into operational workflows, real-time sports system architectures, and technical decisions from the Ethertrix team.

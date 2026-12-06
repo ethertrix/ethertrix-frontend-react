@@ -95,7 +95,8 @@ export default function ServicesPage() {
             <span>Enterprise &amp; Sports Capabilities</span>
           </div>
           <h1 className="font-display text-4xl font-black tracking-tight sm:text-6xl uppercase">
-            Technology &amp; Sports Management Services.
+            Technology &amp;{' '}
+            <span className="text-brand-gradient">Sports Management Services.</span>
           </h1>
           <p className="text-lg text-slate-300 leading-relaxed">
             Ethertrix works with organizations from initial idea &rarr; product &rarr; deployment &rarr; ongoing technology support, engineering robust full-stack platforms and sports management systems.

@@ -73,7 +73,8 @@ export default function WhoWeServeSection() {
             Stakeholders &amp; Operators
           </span>
           <h2 className="font-display text-3xl font-black tracking-tight text-white sm:text-4xl lg:text-5xl uppercase">
-            Built for the people who run sports.
+            Built for the people who{' '}
+            <span className="text-brand-gradient">run sports.</span>
           </h2>
           <p className="text-base sm:text-lg leading-relaxed text-slate-300">
             From grassroots academies to state federations and arena operators, our technology eliminates operational chaos and gives leaders total control.

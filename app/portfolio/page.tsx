@@ -23,7 +23,8 @@ export default function PortfolioPage() {
             <span>Portfolio &amp; Work</span>
           </div>
           <h1 className="font-display text-4xl font-black tracking-tight sm:text-6xl uppercase">
-            Software Built for Real-World Operations.
+            Software Built for{' '}
+            <span className="text-brand-gradient">Real-World Operations.</span>
           </h1>
           <p className="text-lg text-slate-300 leading-relaxed">
             We turn complex operational bottlenecks into mission-critical Web, Mobile, and Cloud platforms. Discover our proprietary products and client systems across sports technology, logistics, social discovery, and legal compliance.

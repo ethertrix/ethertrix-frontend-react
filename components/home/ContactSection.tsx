@@ -87,7 +87,7 @@ export default function ContactSection() {
               Initiate a Conversation
             </span>
             <h2 className="font-display text-3xl font-black tracking-tight text-white sm:text-4xl uppercase">
-              Have a sports technology challenge?
+              Have a <span className="text-brand-gradient">sports technology challenge?</span>
             </h2>
             <p className="text-base leading-relaxed text-slate-300">
               Let&apos;s talk about building your next digital solution. Whether you want to adopt the Ethertrix Sports OS platform or engineer a custom digital system, our engineering team is ready to assist.

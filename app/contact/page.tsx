@@ -21,7 +21,8 @@ export default function ContactPage() {
             <span>Direct Access to Technical Leadership</span>
           </div>
           <h1 className="font-display text-4xl font-black tracking-tight sm:text-6xl uppercase">
-            Let&apos;s Build the Future of Sports Operations.
+            Let&apos;s Build the{' '}
+            <span className="text-brand-gradient">Future of Sports Operations.</span>
           </h1>
           <p className="text-lg text-slate-300 leading-relaxed">
             Whether you run a sports tournament, manage a multi-court facility, or need custom enterprise software engineered from scratch, we want to hear from you.

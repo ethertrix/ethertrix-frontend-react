@@ -73,7 +73,8 @@ export default function TechServicesSection() {
             Engineering Capabilities
           </span>
           <h2 className="font-display text-3xl font-black tracking-tight text-white sm:text-4xl lg:text-5xl uppercase">
-            From ideas to production-ready technology.
+            From ideas to{' '}
+            <span className="text-brand-gradient">production-ready technology.</span>
           </h2>
           <p className="text-base sm:text-lg leading-relaxed text-slate-300">
             Ethertrix works with organizations to transform complex requirements into reliable, scalable digital products. We accompany our partners from initial idea &rarr; product &rarr; deployment &rarr; ongoing technology support.

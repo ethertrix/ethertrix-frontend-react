@@ -38,7 +38,7 @@ export default function WhyEthertrixSection() {
             Our Advantage
           </span>
           <h2 className="font-display text-3xl font-black tracking-tight text-white sm:text-4xl lg:text-5xl uppercase">
-            Why build with Ethertrix?
+            Why build with <span className="text-brand-gradient">Ethertrix?</span>
           </h2>
           <p className="text-base sm:text-lg leading-relaxed text-slate-300">
             Technology is only as good as the operational understanding behind it. Here is what sets our approach apart.

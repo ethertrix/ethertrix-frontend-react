@@ -13,7 +13,8 @@ export default function PartnershipsSection() {
             <span>Ecosystem Collaboration</span>
           </div>
           <h2 className="font-display text-3xl font-black tracking-tight text-white sm:text-4xl lg:text-5xl uppercase">
-            Let&apos;s build the sports technology ecosystem together.
+            Let&apos;s build the{' '}
+            <span className="text-brand-gradient">sports technology ecosystem</span> together.
           </h2>
           <p className="text-base sm:text-lg leading-relaxed text-slate-300">
             Whether you are a sports federation seeking digital governance, a tournament promoter needing bracket automation, or an arena chain looking to maximize court yield, we want to build with you.

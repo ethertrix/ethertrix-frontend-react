@@ -12,7 +12,7 @@ export default function ProductsAndSolutionsSection() {
             Business Model &amp; Offerings
           </span>
           <h2 className="font-display text-3xl font-black tracking-tight text-white sm:text-4xl lg:text-5xl uppercase">
-            Products &amp; Client Solutions
+            Products &amp; <span className="text-brand-gradient">Client Solutions</span>
           </h2>
           <p className="text-base sm:text-lg leading-relaxed text-slate-300">
             Ethertrix operates on two clearly defined, mutually reinforcing pillars: our proprietary SaaS products and our bespoke engineering solutions for clients.

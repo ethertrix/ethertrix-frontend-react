@@ -14,7 +14,8 @@ export default function InvestorEcosystemSection() {
                 Ecosystem &amp; Strategy
               </span>
               <h2 className="font-display text-3xl font-black tracking-tight text-white sm:text-4xl uppercase">
-                Building from India for the global sports ecosystem.
+                Building from India for the{' '}
+                <span className="text-brand-gradient">global sports ecosystem.</span>
               </h2>
               <p className="text-base leading-relaxed text-slate-300">
                 The global sports and tournament management ecosystem is undergoing a generational shift from fragmented offline operations to connected cloud platforms. Ethertrix is positioned at the intersection of this transition—combining world-class software engineering in Chennai with global product vision.

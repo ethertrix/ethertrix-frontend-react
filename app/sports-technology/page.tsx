@@ -78,7 +78,8 @@ export default function SportsTechnologyPage() {
             <span>Dedicated Sports Technology Hub</span>
           </div>
           <h1 className="font-display text-4xl font-black tracking-tight sm:text-6xl uppercase">
-            Technology for the Sports Ecosystem.
+            Technology for the{' '}
+            <span className="text-brand-gradient">Sports Ecosystem.</span>
           </h1>
           <p className="text-lg text-slate-300 leading-relaxed">
             Ethertrix combines modern software engineering with a deep understanding of operational workflows to help sports organizations, tournament directors, and facility owners digitize every aspect of their operations.

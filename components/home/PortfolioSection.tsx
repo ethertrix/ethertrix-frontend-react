@@ -29,7 +29,7 @@ export default function PortfolioSection() {
             Engineering Track Record
           </span>
           <h2 className="font-display text-3xl font-black tracking-tight text-white sm:text-4xl lg:text-5xl uppercase">
-            Portfolio &amp; Solutions
+            Portfolio &amp; <span className="text-brand-gradient">Solutions</span>
           </h2>
           <p className="text-base sm:text-lg leading-relaxed text-slate-300">
             Real systems engineered for high-concurrency operations, mission-critical workflows, and enterprise compliance.

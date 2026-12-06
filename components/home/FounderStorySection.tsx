@@ -18,7 +18,8 @@ export default function FounderStorySection() {
               </div>
 
               <h2 className="font-display text-3xl font-black tracking-tight text-white sm:text-4xl uppercase">
-                Engineering + Software + Entrepreneurship
+                Engineering + Software +{' '}
+                <span className="text-brand-gradient">Entrepreneurship</span>
               </h2>
 
               <p className="text-base sm:text-lg leading-relaxed text-slate-300">

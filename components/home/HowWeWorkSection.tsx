@@ -55,7 +55,7 @@ export default function HowWeWorkSection() {
             Our Methodology
           </span>
           <h2 className="font-display text-3xl font-black tracking-tight text-white sm:text-4xl lg:text-5xl uppercase">
-            How We Work
+            How We <span className="text-brand-gradient">Work</span>
           </h2>
           <p className="text-base sm:text-lg leading-relaxed text-slate-300">
             A structured, disciplined 5-step engineering process that takes projects from initial ambiguity to production-grade reliability.

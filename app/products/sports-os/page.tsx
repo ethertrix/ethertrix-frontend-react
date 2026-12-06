@@ -28,7 +28,7 @@ export default function SportsOSPage() {
             </div>
 
             <h1 className="font-display text-4xl font-black tracking-tight sm:text-5xl lg:text-6xl leading-[1.08] uppercase">
-              {product.name}
+              Ethertrix <span className="text-brand-gradient">Sports OS</span>
             </h1>
 
             <p className="text-xl sm:text-2xl font-bold text-[#29b6f6]">
