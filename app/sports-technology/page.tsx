@@ -4,16 +4,11 @@ import {
   Calendar,
   Trophy,
   UserCheck,
-  Activity,
-  Sliders,
   Users,
   MapPin,
-  BarChart3,
-  ArrowRight,
-  Sparkles,
-  Building2,
-  Shield,
   Clock,
+  ArrowRight,
+  Zap,
   CheckCircle2,
 } from 'lucide-react';
 
@@ -70,18 +65,19 @@ const sportsPillars = [
 
 export default function SportsTechnologyPage() {
   return (
-    <div className="py-16 lg:py-24 bg-[#060b13] text-white relative overflow-hidden">
-      <div className="ambient-glow-emerald -top-20 left-1/3 opacity-50 pointer-events-none" />
+    <div className="py-16 lg:py-24 bg-[#05080f] text-white relative overflow-hidden">
+      <div className="ambient-glow-blue -top-20 left-1/3 opacity-50 pointer-events-none" />
+      <div className="ambient-glow-orange top-1/2 right-10 opacity-30 pointer-events-none" />
 
       <div className="mx-auto max-w-7xl px-6 lg:px-8 space-y-24">
         
         {/* Header */}
         <div className="max-w-3xl space-y-4">
-          <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1 text-xs font-semibold text-emerald-300">
-            <Sparkles className="h-3.5 w-3.5" />
-            <span>DEDICATED SPORTS TECHNOLOGY HUB</span>
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#ff6d1a]/35 bg-[#ff6d1a]/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#ff6d1a]">
+            <Zap className="h-3.5 w-3.5" />
+            <span>Dedicated Sports Technology Hub</span>
           </div>
-          <h1 className="text-4xl font-extrabold tracking-tight sm:text-6xl">
+          <h1 className="font-display text-4xl font-black tracking-tight sm:text-6xl uppercase">
             Technology for the Sports Ecosystem.
           </h1>
           <p className="text-lg text-slate-300 leading-relaxed">
@@ -90,13 +86,13 @@ export default function SportsTechnologyPage() {
         </div>
 
         {/* Flagship Sports OS Showcase Callout */}
-        <div className="rounded-3xl border border-emerald-500/30 bg-gradient-to-r from-[#0c182a] via-[#091222] to-[#070f1e] p-8 lg:p-12 shadow-2xl">
+        <div className="rounded-3xl border border-[#ff6d1a]/35 bg-gradient-to-r from-[#131d33] via-[#09101f] to-[#070b15] p-8 lg:p-12 shadow-2xl">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-8 space-y-4">
-              <span className="rounded bg-emerald-500/20 px-3 py-1 text-xs font-bold uppercase tracking-wider text-emerald-300 border border-emerald-500/30">
+              <span className="rounded bg-[#ff6d1a]/20 px-3 py-1 text-xs font-bold uppercase tracking-wider text-[#ff6d1a] border border-[#ff6d1a]/35">
                 FLAGSHIP PRODUCT
               </span>
-              <h2 className="text-3xl font-extrabold text-white">
+              <h2 className="font-display text-3xl font-black text-white uppercase">
                 Ethertrix Sports OS
               </h2>
               <p className="text-base text-slate-300 leading-relaxed">
@@ -106,7 +102,7 @@ export default function SportsTechnologyPage() {
             <div className="lg:col-span-4 flex justify-start lg:justify-end">
               <Link
                 href="/products/sports-os"
-                className="inline-flex items-center gap-2 rounded-full bg-emerald-500 px-8 py-4 text-xs font-bold uppercase tracking-wider text-slate-950 hover:bg-emerald-400 transition-all shadow-lg shadow-emerald-500/20"
+                className="inline-flex items-center gap-2 rounded-full bg-[#ff6d1a] px-8 py-4 text-xs font-bold uppercase tracking-wider text-slate-950 hover:bg-[#ff8138] transition-all shadow-lg shadow-[#ff6d1a]/25"
               >
                 <span>Explore Sports OS</span>
                 <ArrowRight className="h-4 w-4" />
@@ -118,35 +114,44 @@ export default function SportsTechnologyPage() {
         {/* 6 In-Depth Sports Technology Pillars */}
         <div className="space-y-10">
           <div className="border-b border-white/10 pb-6">
-            <span className="text-xs font-bold uppercase tracking-widest text-emerald-400">
-              FIELD-TESTED CAPABILITIES
+            <span className="text-xs font-bold uppercase tracking-widest text-[#29b6f6]">
+              Field-Tested Capabilities
             </span>
-            <h2 className="text-3xl font-extrabold text-white mt-2">
+            <h2 className="font-display text-3xl font-black text-white mt-2 uppercase">
               Transforming Every Dimension of Sports Operations
             </h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {sportsPillars.map((pillar) => {
+            {sportsPillars.map((pillar, idx) => {
               const Icon = pillar.icon;
+              const isOrange = idx % 2 === 0;
               return (
                 <div
                   key={pillar.title}
-                  className="rounded-3xl border border-white/10 bg-[#091222] p-8 flex flex-col justify-between space-y-6 hover:border-emerald-500/30 transition-all"
+                  className="arena-card rounded-3xl p-8 flex flex-col justify-between space-y-6"
                 >
                   <div className="space-y-4">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400">
+                    <div
+                      className={`flex h-12 w-12 items-center justify-center rounded-2xl border ${
+                        isOrange
+                          ? 'bg-[#ff6d1a]/15 border-[#ff6d1a]/30 text-[#ff6d1a]'
+                          : 'bg-[#29b6f6]/15 border-[#29b6f6]/30 text-[#29b6f6]'
+                      }`}
+                    >
                       <Icon className="h-6 w-6" />
                     </div>
                     <h3 className="text-xl font-bold text-white">{pillar.title}</h3>
-                    <p className="text-xs font-semibold text-emerald-400">{pillar.headline}</p>
+                    <p className={`text-xs font-bold ${isOrange ? 'text-[#ff6d1a]' : 'text-[#29b6f6]'}`}>
+                      {pillar.headline}
+                    </p>
                     <p className="text-xs text-slate-300 leading-relaxed">{pillar.description}</p>
                   </div>
 
-                  <div className="border-t border-white/5 pt-4 space-y-2">
+                  <div className="border-t border-white/10 pt-4 space-y-2">
                     {pillar.features.map((feat) => (
                       <div key={feat} className="flex items-start gap-2 text-xs text-slate-400">
-                        <CheckCircle2 className="h-3.5 w-3.5 text-emerald-400 shrink-0 mt-0.5" />
+                        <CheckCircle2 className={`h-3.5 w-3.5 shrink-0 mt-0.5 ${isOrange ? 'text-[#ff6d1a]' : 'text-[#29b6f6]'}`} />
                         <span>{feat}</span>
                       </div>
                     ))}
@@ -158,8 +163,8 @@ export default function SportsTechnologyPage() {
         </div>
 
         {/* Bottom CTA */}
-        <div className="rounded-3xl border border-white/10 bg-[#081120] p-8 lg:p-12 text-center max-w-4xl mx-auto space-y-6">
-          <h2 className="text-2xl sm:text-3xl font-bold text-white">
+        <div className="rounded-3xl border border-[#29b6f6]/30 bg-[#09101f] p-8 lg:p-12 text-center max-w-4xl mx-auto space-y-6">
+          <h2 className="font-display text-2xl sm:text-3xl font-black text-white uppercase">
             Modernize Your Sports Organization Today
           </h2>
           <p className="text-slate-300 text-sm sm:text-base max-w-xl mx-auto">
@@ -168,7 +173,7 @@ export default function SportsTechnologyPage() {
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link
               href="/contact?interest=sports-technology"
-              className="inline-flex items-center gap-2 rounded-full bg-emerald-500 px-8 py-3.5 text-xs font-bold uppercase tracking-wider text-slate-950 hover:bg-emerald-400 transition-all shadow-lg shadow-emerald-500/20"
+              className="inline-flex items-center gap-2 rounded-full bg-[#ff6d1a] px-8 py-3.5 text-xs font-bold uppercase tracking-wider text-slate-950 hover:bg-[#ff8138] transition-all shadow-lg shadow-[#ff6d1a]/25"
             >
               <span>Talk to Sports Tech Team</span>
               <ArrowRight className="h-4 w-4" />

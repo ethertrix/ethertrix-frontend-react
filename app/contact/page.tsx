@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import ContactSection from '@/components/home/ContactSection';
-import { Sparkles, MapPin, Mail, Phone, Clock, ShieldCheck } from 'lucide-react';
+import { Zap } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Contact Ethertrix | Initiate a Project or Sports OS Demo',
@@ -10,17 +10,17 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <div className="py-16 lg:py-24 bg-[#060b13] text-white relative overflow-hidden">
-      <div className="ambient-glow-emerald -top-20 left-1/4 opacity-40 pointer-events-none" />
+    <div className="py-16 lg:py-24 bg-[#05080f] text-white relative overflow-hidden">
+      <div className="ambient-glow-blue -top-20 left-1/4 opacity-45 pointer-events-none" />
 
       <div className="mx-auto max-w-7xl px-6 lg:px-8 space-y-16">
         {/* Header */}
         <div className="max-w-3xl space-y-4">
-          <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1 text-xs font-semibold text-emerald-300">
-            <Sparkles className="h-3.5 w-3.5" />
-            <span>DIRECT ACCESS TO TECHNICAL LEADERSHIP</span>
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#ff6d1a]/35 bg-[#ff6d1a]/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#ff6d1a]">
+            <Zap className="h-3.5 w-3.5" />
+            <span>Direct Access to Technical Leadership</span>
           </div>
-          <h1 className="text-4xl font-extrabold tracking-tight sm:text-6xl">
+          <h1 className="font-display text-4xl font-black tracking-tight sm:text-6xl uppercase">
             Let&apos;s Build the Future of Sports Operations.
           </h1>
           <p className="text-lg text-slate-300 leading-relaxed">

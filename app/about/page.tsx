@@ -1,19 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import {
-  MapPin,
-  Globe,
-  Sparkles,
-  ArrowRight,
-  ShieldCheck,
-  Cpu,
-  Trophy,
-  Users,
-  Lightbulb,
-  HeartHandshake,
-  Brain,
-  Compass,
-} from 'lucide-react';
+import { Zap, ArrowRight, Cpu, Trophy } from 'lucide-react';
 import { fallbackCompanyProfile } from '@/lib/fallback-data';
 
 export const metadata: Metadata = {
@@ -26,24 +13,24 @@ export default function AboutPage() {
   const company = fallbackCompanyProfile;
 
   return (
-    <div className="py-16 lg:py-24 bg-[#060b13] text-white relative overflow-hidden">
-      <div className="ambient-glow-emerald -top-20 right-1/4 opacity-40 pointer-events-none" />
-      <div className="ambient-glow-blue top-1/2 left-10 opacity-30 pointer-events-none" />
+    <div className="py-16 lg:py-24 bg-[#05080f] text-white relative overflow-hidden">
+      <div className="ambient-glow-blue -top-20 right-1/4 opacity-45 pointer-events-none" />
+      <div className="ambient-glow-orange top-1/2 left-10 opacity-30 pointer-events-none" />
 
       <div className="mx-auto max-w-7xl px-6 lg:px-8 space-y-24">
         
         {/* Header */}
         <div className="max-w-3xl space-y-4">
-          <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1 text-xs font-semibold text-emerald-300">
-            <Sparkles className="h-3.5 w-3.5" />
-            <span>ABOUT ETHERTRIX</span>
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#29b6f6]/35 bg-[#29b6f6]/10 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#29b6f6]">
+            <Zap className="h-3.5 w-3.5 text-[#ff6d1a]" />
+            <span>About Ethertrix</span>
           </div>
 
-          <h1 className="text-4xl font-extrabold tracking-tight sm:text-6xl">
+          <h1 className="font-display text-4xl font-black tracking-tight sm:text-6xl uppercase">
             Technology That Powers Sports Operations.
           </h1>
 
-          <p className="text-xl font-medium text-emerald-400">
+          <p className="text-xl font-bold text-[#ff6d1a]">
             &ldquo;A technology company building products and powering the next generation of sports operations.&rdquo;
           </p>
 
@@ -54,46 +41,46 @@ export default function AboutPage() {
 
         {/* Two Connected Operational Areas */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          <div className="rounded-3xl border border-emerald-500/30 bg-[#091222] p-8 lg:p-10 space-y-4">
+          <div className="arena-card rounded-3xl p-8 lg:p-10 space-y-4 border-l-4 border-l-[#ff6d1a]">
             <div className="flex items-center gap-3">
-              <div className="h-10 w-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400">
+              <div className="h-10 w-10 rounded-xl bg-[#ff6d1a]/15 border border-[#ff6d1a]/30 flex items-center justify-center text-[#ff6d1a]">
                 <Trophy className="h-5 w-5" />
               </div>
-              <span className="text-xs font-bold uppercase tracking-wider text-emerald-400">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#ff6d1a]">
                 Area 01 &bull; Products
               </span>
             </div>
-            <h2 className="text-2xl font-bold text-white">
+            <h2 className="font-display text-2xl font-bold text-white">
               Scalable SaaS Products
             </h2>
             <p className="text-sm text-slate-300 leading-relaxed">
               Building proprietary SaaS products, headlined by the <strong className="text-white">Ethertrix Sports Operating System</strong>—our unified platform connecting events, competitions, registrations, courtside referee scoring, athlete passports, and venue management.
             </p>
             <div className="pt-2">
-              <Link href="/products/sports-os" className="text-xs font-bold uppercase tracking-wider text-emerald-400 hover:text-emerald-300 inline-flex items-center gap-1">
+              <Link href="/products/sports-os" className="text-xs font-bold uppercase tracking-wider text-[#ff6d1a] hover:text-[#ff8138] inline-flex items-center gap-1">
                 <span>Explore Sports OS</span>
                 <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             </div>
           </div>
 
-          <div className="rounded-3xl border border-cyan-500/30 bg-[#091222] p-8 lg:p-10 space-y-4">
+          <div className="arena-card rounded-3xl p-8 lg:p-10 space-y-4 border-l-4 border-l-[#29b6f6]">
             <div className="flex items-center gap-3">
-              <div className="h-10 w-10 rounded-xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400">
+              <div className="h-10 w-10 rounded-xl bg-[#29b6f6]/15 border border-[#29b6f6]/30 flex items-center justify-center text-[#29b6f6]">
                 <Cpu className="h-5 w-5" />
               </div>
-              <span className="text-xs font-bold uppercase tracking-wider text-cyan-400">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#29b6f6]">
                 Area 02 &bull; Services
               </span>
             </div>
-            <h2 className="text-2xl font-bold text-white">
+            <h2 className="font-display text-2xl font-bold text-white">
               Technology &amp; Sports Services
             </h2>
             <p className="text-sm text-slate-300 leading-relaxed">
               Helping organizations build, digitize, and manage technology-driven business and sports operations. We accompany our partners from initial idea &rarr; product &rarr; deployment &rarr; ongoing technology support.
             </p>
             <div className="pt-2">
-              <Link href="/services" className="text-xs font-bold uppercase tracking-wider text-cyan-400 hover:text-cyan-300 inline-flex items-center gap-1">
+              <Link href="/services" className="text-xs font-bold uppercase tracking-wider text-[#29b6f6] hover:text-sky-300 inline-flex items-center gap-1">
                 <span>Explore Services</span>
                 <ArrowRight className="h-3.5 w-3.5" />
               </Link>
@@ -102,12 +89,12 @@ export default function AboutPage() {
         </div>
 
         {/* Founder & Company Story */}
-        <div id="founder-story" className="rounded-3xl border border-white/10 bg-[#081120] p-8 lg:p-14 space-y-6">
+        <div id="founder-story" className="rounded-3xl border border-white/10 bg-[#09101f] p-8 lg:p-14 space-y-6">
           <div className="max-w-3xl space-y-4">
-            <span className="text-xs font-bold uppercase tracking-widest text-emerald-400">
-              ORIGINS &amp; VALUES
+            <span className="text-xs font-bold uppercase tracking-widest text-[#ff6d1a]">
+              Origins &amp; Values
             </span>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+            <h2 className="font-display text-3xl sm:text-4xl font-black text-white uppercase">
               Engineering + Software + Entrepreneurship
             </h2>
             <p className="text-base sm:text-lg text-slate-300 leading-relaxed">
@@ -117,7 +104,7 @@ export default function AboutPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-6 border-t border-white/10">
             <div className="space-y-2">
-              <span className="text-xs font-mono font-bold text-emerald-400">01</span>
+              <span className="text-xs font-mono font-bold text-[#ff6d1a]">01</span>
               <h3 className="text-base font-bold text-white">Headquartered in Chennai</h3>
               <p className="text-xs text-slate-400 leading-relaxed">
                 Operating out of Chennai, Tamil Nadu, India, with an engineering team passionate about both athletic operations and high-availability code.
@@ -125,7 +112,7 @@ export default function AboutPage() {
             </div>
 
             <div className="space-y-2">
-              <span className="text-xs font-mono font-bold text-cyan-400">02</span>
+              <span className="text-xs font-mono font-bold text-[#29b6f6]">02</span>
               <h3 className="text-base font-bold text-white">Direct Technical Engagement</h3>
               <p className="text-xs text-slate-400 leading-relaxed">
                 No salespeople or middle layers. Clients and partners work directly with our engineering leadership from day one.
@@ -133,7 +120,7 @@ export default function AboutPage() {
             </div>
 
             <div className="space-y-2">
-              <span className="text-xs font-mono font-bold text-blue-400">03</span>
+              <span className="text-xs font-mono font-bold text-[#ff6d1a]">03</span>
               <h3 className="text-base font-bold text-white">Capital Efficiency &amp; Integrity</h3>
               <p className="text-xs text-slate-400 leading-relaxed">
                 We believe in genuine operational utility and zero data loss over exaggerated metrics or vanity valuations.
@@ -145,18 +132,18 @@ export default function AboutPage() {
         {/* 5-Step Journey */}
         <div className="space-y-8">
           <div>
-            <span className="text-xs font-bold uppercase tracking-widest text-slate-400">
-              OUR LIFECYCLE
+            <span className="text-xs font-bold uppercase tracking-widest text-[#29b6f6]">
+              Our Lifecycle
             </span>
-            <h2 className="text-2xl sm:text-3xl font-bold text-white mt-2">
+            <h2 className="font-display text-2xl sm:text-3xl font-black text-white mt-2 uppercase">
               Discover &rarr; Design &rarr; Build &rarr; Deploy &rarr; Scale
             </h2>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-5 gap-4">
             {company.journeySteps.map((step) => (
-              <div key={step.step} className="rounded-xl border border-white/5 bg-[#091222] p-5 space-y-2">
-                <span className="text-xs font-mono font-bold text-emerald-400">{step.step}</span>
+              <div key={step.step} className="arena-card rounded-xl p-5 space-y-2">
+                <span className="text-xs font-mono font-bold text-[#ff6d1a]">{step.step}</span>
                 <h3 className="text-base font-bold text-white">{step.title}</h3>
                 <p className="text-xs text-slate-400 leading-relaxed">{step.description}</p>
               </div>
@@ -165,8 +152,8 @@ export default function AboutPage() {
         </div>
 
         {/* Bottom CTA */}
-        <div className="rounded-3xl border border-white/10 bg-[#081120] p-8 lg:p-12 text-center max-w-4xl mx-auto space-y-6">
-          <h2 className="text-2xl sm:text-3xl font-bold text-white">
+        <div className="rounded-3xl border border-[#29b6f6]/30 bg-[#09101f] p-8 lg:p-12 text-center max-w-4xl mx-auto space-y-6">
+          <h2 className="font-display text-2xl sm:text-3xl font-black text-white uppercase">
             Ready to Build With Ethertrix?
           </h2>
           <p className="text-slate-300 text-sm sm:text-base max-w-xl mx-auto">
@@ -175,7 +162,7 @@ export default function AboutPage() {
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 rounded-full bg-emerald-500 px-8 py-3.5 text-xs font-bold uppercase tracking-wider text-slate-950 hover:bg-emerald-400 transition-all shadow-lg shadow-emerald-500/20"
+              className="inline-flex items-center gap-2 rounded-full bg-[#ff6d1a] px-8 py-3.5 text-xs font-bold uppercase tracking-wider text-slate-950 hover:bg-[#ff8138] transition-all shadow-lg shadow-[#ff6d1a]/25"
             >
               <span>Let&apos;s Talk</span>
               <ArrowRight className="h-4 w-4" />
